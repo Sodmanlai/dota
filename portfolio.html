@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vibe & AI Names ✨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-gradient-to-br from-purple-500 via-pink-500 to-blue-500 text-white font-poppins min-h-screen"
+  >
+    <!-- Header -->
+    <header class="text-center py-12">
+      <h1 class="text-5xl font-extrabold mb-4 animate-fadeIn">
+        ✨ Vibe Coding & AI Names ✨
+      </h1>
+      <p class="text-xl animate-fadeIn">
+        Discover your vibe and learn about AI & Mythology names!
+      </p>
+    </header>
+
+    <!-- Vibe Generator Section -->
+    <section class="flex flex-col items-center mt-6 mb-12">
+      <div
+        id="vibe"
+        class="text-4xl font-bold mb-6 animate-fadeIn transition-transform duration-500"
+      >
+        Press a button to feel your vibe
+      </div>
+      <div class="flex flex-col sm:flex-row gap-6">
+        <button
+          onclick="generateVibe('mood')"
+          class="px-8 py-4 text-2xl rounded-2xl bg-white text-purple-700 font-bold hover:scale-110 transition-transform duration-300 shadow-lg"
+        >
+          Mood Vibe
+        </button>
+        <button
+          onclick="generateVibe('energy')"
+          class="px-8 py-4 text-2xl rounded-2xl bg-white text-pink-600 font-bold hover:scale-110 transition-transform duration-300 shadow-lg"
+        >
+          Energy Vibe
+        </button>
+        <button
+          onclick="generateVibe('creativity')"
+          class="px-8 py-4 text-2xl rounded-2xl bg-white text-blue-600 font-bold hover:scale-110 transition-transform duration-300 shadow-lg"
+        >
+          Creativity Vibe
+        </button>
+      </div>
+      <div
+        id="description"
+        class="text-xl mt-6 max-w-xl text-center opacity-0 transition-opacity duration-500"
+      ></div>
+    </section>
+
+    <!-- Search Input -->
+    <section class="flex flex-col items-center mb-6 px-4 w-full">
+      <input
+        type="text"
+        id="searchInput"
+        onkeyup="searchTable()"
+        placeholder="Search AI or Mythology names..."
+        class="px-4 py-2 w-full max-w-lg rounded-lg text-gray-800"
+      />
+    </section>
+
+    <!-- AI Names Table Section -->
+    <section
+      class="flex flex-col items-center mb-12 px-4 w-full overflow-x-auto"
+    >
+      <h2 class="text-4xl font-bold mb-6 text-white">
+        AI & Mythology Names Explained
+      </h2>
+      <table
+        id="namesTable"
+        class="min-w-full bg-white text-gray-800 shadow-md rounded-lg overflow-hidden"
+      >
+        <thead class="bg-purple-500 text-white">
+          <tr>
+            <th class="py-3 px-6 text-left">Category</th>
+            <th class="py-3 px-6 text-left">Name</th>
+            <th class="py-3 px-6 text-left">Explanation</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+          <!-- Chatbots -->
+          <tr class="hover:bg-purple-50 transition">
+            <td class="py-3 px-6">Chatbots</td>
+            <td class="py-3 px-6">Ivona</td>
+            <td class="py-3 px-6">
+              A text-to-speech AI used to generate natural voice output.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Alexa</td>
+            <td class="py-3 px-6">
+              Amazon’s AI voice assistant for smart devices and queries.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Vika</td>
+            <td class="py-3 px-6">
+              A conversational AI chatbot designed for casual interaction.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Sophia</td>
+            <td class="py-3 px-6">
+              AI humanoid robot developed to mimic human expressions and
+              conversation.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Einstein</td>
+            <td class="py-3 px-6">
+              Salesforce AI chatbot focused on analytics and business insights.
+            </td>
+          </tr>
+
+          <!-- Virtual Assistants -->
+          <tr class="hover:bg-purple-50 transition">
+            <td class="py-3 px-6">Virtual Assistants</td>
+            <td class="py-3 px-6">Siri</td>
+            <td class="py-3 px-6">
+              Apple’s AI assistant integrated into iOS devices.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Cortana</td>
+            <td class="py-3 px-6">
+              Microsoft’s virtual assistant for Windows and productivity tools.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Watson</td>
+            <td class="py-3 px-6">
+              IBM AI platform for data analytics, natural language processing,
+              and automation.
+            </td>
+          </tr>
+
+          <!-- AI Tools -->
+          <tr class="hover:bg-purple-50 transition">
+            <td class="py-3 px-6">AI Tools</td>
+            <td class="py-3 px-6">ChatGPT</td>
+            <td class="py-3 px-6">
+              OpenAI language model that generates human-like text responses.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Microsoft Copilot</td>
+            <td class="py-3 px-6">
+              AI tool integrated into Microsoft Office for writing, coding, and
+              productivity.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Bing Image Creator</td>
+            <td class="py-3 px-6">
+              Generates images from text prompts using AI models.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Google Gemini</td>
+            <td class="py-3 px-6">
+              Next-gen AI by Google for creative and analytical applications.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Adobe Firefly</td>
+            <td class="py-3 px-6">
+              AI tool by Adobe for generating images, text effects, and visual
+              content.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">MidJourney</td>
+            <td class="py-3 px-6">
+              AI platform to create highly artistic images from prompts.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">DALL·E</td>
+            <td class="py-3 px-6">
+              OpenAI image generation AI that turns text descriptions into
+              visuals.
+            </td>
+          </tr>
+
+          <!-- Mythological References -->
+          <tr class="hover:bg-purple-50 transition">
+            <td class="py-3 px-6">Mythological References</td>
+            <td class="py-3 px-6">Eos</td>
+            <td class="py-3 px-6">
+              Greek goddess of the dawn, symbolizing new beginnings.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Nova</td>
+            <td class="py-3 px-6">
+              Astronomical term for a bright, exploding star; symbolizes
+              brilliance.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Atlas</td>
+            <td class="py-3 px-6">
+              Titan in Greek mythology who held the heavens on his shoulders.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Zephyr</td>
+            <td class="py-3 px-6">
+              Greek god of the west wind, symbolizes gentle breezes and
+              creativity.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Hermes</td>
+            <td class="py-3 px-6">
+              Messenger god of Greek mythology, representing speed and
+              communication.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Athena</td>
+            <td class="py-3 px-6">
+              Greek goddess of wisdom and strategy, inspires knowledge and
+              creativity.
+            </td>
+          </tr>
+          <tr class="hover:bg-purple-50 transition">
+            <td></td>
+            <td class="py-3 px-6">Apollo</td>
+            <td class="py-3 px-6">
+              Greek god of the sun, arts, and prophecy, symbolizes inspiration
+              and clarity.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-sm opacity-80 mb-8">
+      Made with ❤️ by Vibe Coding & AI Names
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+      const vibes = {
+        mood: [
+          {
+            vibe: "calm 🌿",
+            desc: "Relax, breathe, and let your mind wander.",
+          },
+          {
+            vibe: "dreamy 🌙",
+            desc: "Time to imagine and create beautiful thoughts.",
+          },
+          { vibe: "chill ❄️", desc: "Nothing can shake your peace today." },
+          { vibe: "happy 🌞", desc: "Radiate joy and positivity everywhere." },
+          {
+            vibe: "mysterious 🌌",
+            desc: "A little curiosity leads to big adventures.",
+          },
+        ],
+        energy: [
+          {
+            vibe: "focused 🔥",
+            desc: "Zero distractions, pure productivity mode.",
+          },
+          { vibe: "hype ⚡", desc: "Energy levels off the charts, go get it!" },
+          {
+            vibe: "lazy 🛋️",
+            desc: "Relax and recharge — it’s ok to slow down.",
+          },
+          {
+            vibe: "motivated 💪",
+            desc: "Push forward with confidence and strength.",
+          },
+        ],
+        creativity: [
+          {
+            vibe: "spark ✨",
+            desc: "Ideas are flowing freely — jot them down!",
+          },
+          {
+            vibe: "artistic 🎨",
+            desc: "Express yourself through colors and forms.",
+          },
+          {
+            vibe: "innovative 💡",
+            desc: "Think outside the box, solutions await.",
+          },
+          {
+            vibe: "curious 🧐",
+            desc: "Explore, question, and discover new things.",
+          },
+        ],
+      };
+
+      function generateVibe(category) {
+        const random =
+          vibes[category][Math.floor(Math.random() * vibes[category].length)];
+        const vibeDiv = document.getElementById("vibe");
+        const descDiv = document.getElementById("description");
+
+        vibeDiv.style.transform = "scale(1.2)";
+        vibeDiv.style.opacity = "0";
+        descDiv.style.opacity = "0";
+
+        setTimeout(() => {
+          vibeDiv.textContent = random.vibe;
+          descDiv.textContent = random.desc;
+          vibeDiv.style.transform = "scale(1)";
+          vibeDiv.style.opacity = "1";
+          descDiv.style.opacity = "1";
+        }, 200);
+      }
+
+      // Search function for table
+      function searchTable() {
+        const input = document
+          .getElementById("searchInput")
+          .value.toLowerCase();
+        const table = document.getElementById("namesTable");
+        const rows = table.getElementsByTagName("tr");
+
+        for (let i = 1; i < rows.length; i++) {
+          const cells = rows[i].getElementsByTagName("td");
+          let match = false;
+          for (let j = 0; j < cells.length; j++) {
+            if (cells[j].textContent.toLowerCase().includes(input)) {
+              match = true;
+              break;
+            }
+          }
+          rows[i].style.display = match ? "" : "none";
+        }
+      }
+    </script>
+
+    <style>
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fadeIn {
+        animation: fadeIn 1s ease-in-out;
+      }
+    </style>
+  </body>
+</html>
